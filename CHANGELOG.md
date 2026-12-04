@@ -2,6 +2,41 @@
 
 All notable changes to the Customaise Chrome extension are documented here.
 
+## [1.7.0] - Released
+
+Available in the Chrome Web Store since 4 December 2026.
+
+### Added
+
+- The chat tests what it builds on the page itself: it reloads the page, looks at the result, and clicks and types as you would. A bar at the top of the page shows what it is doing and lets you stop it.
+- Before the chat first looks at or uses a site, it asks you, once per chat and site. With Full access on in Agent permissions it goes ahead, as your connected agents do.
+- Revert puts your scripts back to any reply in the chat, and Redo brings back what it replaced. Edit one of your messages to send it again from that point.
+- A chat can work on several scripts. The Scripts button in its header lists them and what each reply changed.
+- Chats are named by AI after your first message.
+- Hover a reply’s tokens to see what it read, what came from the cache and what it wrote. The context ring shows how full the chat is. Summarise shortens it whenever you like, and it happens by itself when the chat gets long.
+
+### Improved
+
+- In-browser Chat is now one conversation. Ask about the page, use its tools, or have it build and change your scripts, all in the same chat, with no modes, plans or steps to choose.
+- Each thing the chat does shows as a line you can open, and each change to a script as a diff. While it works you can stop it, or send another message, which it reads at its next step.
+- Chats on Customaise tokens run on Hydrogen, one model picked for its performance for the price. Power Users choose its reasoning level. On your own key you choose the model and reasoning, now including every Gemini 4 model on a Gemini key.
+- Tokens are counted at the model’s own prices: on Hydrogen, reading from the cache counts a twentieth and writing counts five. Monthly allowances are now 100K on Free and 2M on Power User, and a Token Pack holds 4M. If you subscribed before this release you keep 5M, and packs you already bought keep theirs.
+- Gemini Nano and the separate Browser Agent leave the chat. The chat tests on the page itself, and your scripts can still use Nano with @grant CM_promptAI.
+- Elements you pick are checked when a script is saved and still found after a site changes, and a script can act on every element like the one you picked.
+
+### Fixed
+
+- The toolbar icon opens the panel on tabs that were open when Customaise updated, and the panel always shows when you click quickly or reopen it after closing.
+- A page tool whose page changes or closes while it runs now ends at once. It used to wait five minutes.
+- Voice input works in the panel on customaise.com.
+- Security improvements.
+
+### Companion update
+
+- **MCP/CLI 4.0.0** and the matching **Claude Desktop 4.0.0 bundle**: your coding agent loads Customaise’s guides as skills when it needs them, can wait for your approval in the background, and `customaise doctor` shows which Customaise build is running. No tool or resource changes.
+
+---
+
 ## [1.6.1] - Released
 
 Available in the Chrome Web Store since 26 November 2026.
