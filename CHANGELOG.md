@@ -2,6 +2,32 @@
 
 All notable changes to the Customaise Chrome extension are documented here.
 
+## [1.7.1] - Released
+
+Available in the Chrome Web Store since 15 December 2026.
+
+### Improved
+
+- A script’s list of remotes says when Customaise could not check it with its server just now.
+- In a script’s Quick Actions, an excluded site now offers to run the script there again, and says what each click did.
+
+### Fixed
+
+- A remote you ended stays ended. A script that keeps its remote up to date by itself could bring it back under a new link.
+- With a site open in several tabs or accounts, a remote’s taps go to a tab that opened the remote, and stay with the tab it was opened from after that tab reloads.
+- Script Decisions no longer sends the same inputs twice when a script asks again while they are being answered, and its loop guard keeps counting inputs whose reply was lost.
+- When your provider rejects the key you saved for Script Decisions, the script’s Decisions menu and its status say so. They showed the script as enabled.
+- A script keeps its Script Decisions provider when it updates, when you edit it, and when you include or exclude a page. Each of these asked you to choose the provider again, and the script got no answers until you did.
+- The chat’s model picker and composer name a model only once Customaise knows whether you use your own key. They briefly showed Flash-Lite, Flash and Pro.
+- With no key saved, Settings says to add one when you choose your own key. It said Token Packs would be used, which was not so, and called your provider “null”.
+- When your agent gives a page tool an option the tool does not have, it is told which options the tool has, and nothing runs. The tool used to run as if the option had not been given.
+
+### Companion update
+
+- **MCP/CLI 4.0.1** and the matching **Claude Desktop 4.0.1 bundle**: its guides cover what is new for scripts here, CM_remote.update and whether a pending Script Decisions input has been sent. Your agents can also see each script’s version, and when a script’s provider key is missing or was rejected, and can choose the provider for a script shared with you.
+
+---
+
 ## [1.7.0] - Released
 
 Available in the Chrome Web Store since 4 December 2026.
